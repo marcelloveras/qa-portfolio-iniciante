@@ -1,0 +1,24 @@
+# Registro de execução — Login
+
+Preencha durante a execução. Use `Não executado`, `Aprovado`, `Reprovado` ou `Bloqueado`.
+
+| ID | Status | Resultado observado | Evidência | Observações |
+|---|---|---|---|---|
+| CT-LOGIN-001 | Não executado | | | |
+| CT-LOGIN-002 | Não executado | | | |
+| CT-LOGIN-003 | Não executado | | | |
+| CT-LOGIN-004 | Não executado | | | |
+| CT-LOGIN-005 | Não executado | | | |
+| CT-LOGIN-006 | Não executado | | | |
+| CT-LOGIN-007 | Não executado | | | |
+| CT-LOGIN-008 | Não executado | | | |
+
+## Resumo
+- Total de casos:
+- Aprovados:
+- Reprovados:
+- Bloqueados:
+- Não executados:
+
+## Observações gerais
+Descreva aqui problemas de ambiente, limitações e padrões observados.
